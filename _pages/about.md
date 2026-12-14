@@ -27,7 +27,8 @@ with Changpeng Shao<br>
 
 <b>Transducer-based linear combination of unitaries: theory and applications</b><br>
 with Dong An, Dekuan Dong, Changpeng Shao, Chenhao Zhao<br>
-[arXiv:2609.40073](https://arxiv.org/abs/2609.40073)
+[arXiv:2609.40073](https://arxiv.org/abs/2609.40073).
+[QIP 2027](https://qipconference.org/2027/)
 
 <b>Quantum space-depth tradeoffs for coherent block encodings$^{\star}$</b><br>
 with Changpeng Shao<br>
