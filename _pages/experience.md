@@ -76,4 +76,4 @@ Yau Mathematical Sciences Center, Tsinghua University, Beijing, December 2024<br
 # Refereeing
 
 * Journal: [Quantum](https://quantum-journal.org/), [npj Quantum Information](https://www.nature.com/npjqi/), [ACM Transactions on Quantum Computing](https://dl.acm.org/journal/tqc)
-* Conference: [STOC'26](https://acm-stoc.org/stoc2026/), [QIP'26](https://qip2026.lu.lv/), [QIP'25](https://rsvp.duke.edu/event/qip2025/home), [AQIS'25](http://aqis-conf.org/2025/)
+* Conference: [STOC'27](https://acm-stoc.org/stoc2027/), [STACS'27](https://events.gwdg.de/event/1460/), [STOC'26](https://acm-stoc.org/stoc2026/), [QIP'26](https://qip2026.lu.lv/), [QIP'25](https://rsvp.duke.edu/event/qip2025/home), [AQIS'25](http://aqis-conf.org/2025/)
